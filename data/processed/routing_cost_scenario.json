@@ -1,0 +1,14 @@
+{
+  "assumptions": {
+    "enhanced_review_cost_usd": 45,
+    "senior_review_cost_usd": 120,
+    "note": "Illustrative unit costs for capacity planning; replace with the lender's actuals. Not measured savings."
+  },
+  "flagged_applications": 36063,
+  "enhanced": 24967,
+  "senior": 11096,
+  "review_cost_usd": 2455035,
+  "denials_in_flagged_queue": 17911,
+  "share_of_all_denials_in_flagged_queue": 0.7798,
+  "random_review_same_volume_expected_denials": 6630.8
+}

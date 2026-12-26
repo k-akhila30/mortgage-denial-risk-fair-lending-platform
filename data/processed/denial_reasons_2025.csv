@@ -1,0 +1,11 @@
+code,share_of_denied,reason
+1,0.4325206791467131,Debt-to-income ratio
+3,0.20400522420548542,Credit history
+4,0.15668262951676099,Collateral
+7,0.07988680888114932,Credit application incomplete
+9,0.0695254680017414,Other
+6,0.0304309969525468,Unverifiable information
+5,0.018807139747496735,Insufficient cash (down payment/closing)
+2,0.007531562908141053,Employment history
+1111,0.00039181541140618196,
+8,0.00021767522855898998,Mortgage insurance denied

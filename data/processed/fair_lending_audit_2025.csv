@@ -1,0 +1,17 @@
+attribute,group,n,denial_rate,flag_rate,senior_rate,tpr_flag_among_denied,fpr_flag_among_originated,mean_predicted,calibration_gap_pred_minus_actual,denial_rate_ratio_vs_reference,flag_rate_ratio_vs_reference
+derived_race,2 or more minority races,279,0.3477,0.491,0.2186,0.9381,0.2527,0.3264,-0.0213,2.148,1.788
+derived_race,American Indian or Alaska Native,468,0.359,0.4637,0.203,0.8274,0.26,0.3161,-0.0429,2.217,1.689
+derived_race,Asian,9260,0.1754,0.2104,0.0847,0.7549,0.0946,0.1623,-0.0131,1.083,0.766
+derived_race,Black or African American,8481,0.3156,0.4308,0.1634,0.8207,0.251,0.2812,-0.0344,1.949,1.569
+derived_race,Joint,3108,0.1287,0.1908,0.0444,0.6625,0.1211,0.1262,-0.0025,0.795,0.695
+derived_race,Native Hawaiian or Other Pacific Islander,226,0.4425,0.615,0.2965,0.89,0.3968,0.4216,-0.0209,2.733,2.24
+derived_race,Race Not Available,17300,0.2303,0.3341,0.1119,0.796,0.1959,0.2181,-0.0123,1.422,1.217
+derived_race,White,85752,0.1619,0.2746,0.0769,0.7705,0.1789,0.1778,0.016,1.0,1.0
+derived_ethnicity,Ethnicity Not Available,15678,0.2275,0.3298,0.1093,0.788,0.1948,0.2152,-0.0122,1.359,1.215
+derived_ethnicity,Hispanic or Latino,11079,0.2691,0.3903,0.1523,0.8259,0.2299,0.2643,-0.0047,1.608,1.438
+derived_ethnicity,Joint,2770,0.148,0.2274,0.0599,0.7195,0.1419,0.1507,0.0027,0.884,0.838
+derived_ethnicity,Not Hispanic or Latino,95288,0.1674,0.2714,0.0786,0.7702,0.1711,0.1773,0.0099,1.0,1.0
+derived_sex,Female,28364,0.2185,0.343,0.1142,0.8085,0.2128,0.2236,0.0051,0.993,1.032
+derived_sex,Joint,51310,0.1277,0.2162,0.0534,0.7232,0.142,0.1435,0.0158,0.58,0.65
+derived_sex,Male,38194,0.22,0.3325,0.1097,0.7959,0.2019,0.217,-0.003,1.0,1.0
+derived_sex,Sex Not Available,7060,0.2579,0.3602,0.1313,0.8111,0.2035,0.2381,-0.0198,1.172,1.083

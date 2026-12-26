@@ -1,0 +1,70 @@
+{
+  "scope": "Massachusetts, retail owner-occupied non-reverse purchase/refi/improvement, loan $10k-$3M, originated vs denied only",
+  "train_year": 2024,
+  "test_year": 2025,
+  "train_n": 113594,
+  "test_n": 124928,
+  "train_denial_rate": 0.204,
+  "test_denial_rate": 0.1839,
+  "logistic_baseline_2025": {
+    "roc_auc": 0.8303,
+    "pr_auc": 0.6557,
+    "brier": 0.0996,
+    "f1_at_0.5": 0.5875
+  },
+  "lightgbm_2025": {
+    "roc_auc": 0.8826,
+    "pr_auc": 0.7596,
+    "brier": 0.0802,
+    "f1_at_0.5": 0.6747
+  },
+  "lightgbm_best_iteration": 382,
+  "thresholds_from_2024_validation": {
+    "enhanced": 0.1584,
+    "senior": 0.742
+  },
+  "routing_2025": [
+    {
+      "route": "enhanced_document_check",
+      "applications": 24967,
+      "share": 0.1999,
+      "denial_rate": 0.3079,
+      "denials_captured": 7687,
+      "share_of_all_denials": 0.3347
+    },
+    {
+      "route": "senior_underwriter_second_look",
+      "applications": 11096,
+      "share": 0.0888,
+      "denial_rate": 0.9214,
+      "denials_captured": 10224,
+      "share_of_all_denials": 0.4451
+    },
+    {
+      "route": "standard_queue",
+      "applications": 88865,
+      "share": 0.7113,
+      "denial_rate": 0.0569,
+      "denials_captured": 5059,
+      "share_of_all_denials": 0.2202
+    }
+  ],
+  "lender_concentration_2025": {
+    "distinct_lenders": 502,
+    "top10_share": 0.3986
+  },
+  "scenario": {
+    "assumptions": {
+      "enhanced_review_cost_usd": 45,
+      "senior_review_cost_usd": 120,
+      "note": "Illustrative unit costs for capacity planning; replace with the lender's actuals. Not measured savings."
+    },
+    "flagged_applications": 36063,
+    "enhanced": 24967,
+    "senior": 11096,
+    "review_cost_usd": 2455035,
+    "denials_in_flagged_queue": 17911,
+    "share_of_all_denials_in_flagged_queue": 0.7798,
+    "random_review_same_volume_expected_denials": 6630.8
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "numeric": [
+    "log_loan_amount",
+    "log_income",
+    "log_property_value",
+    "ltv",
+    "dti_mid",
+    "dti_is_range",
+    "loan_term",
+    "loan_to_income",
+    "tract_to_msa_income_pct",
+    "income_missing",
+    "ltv_missing",
+    "dti_missing",
+    "property_value_missing"
+  ],
+  "categorical": [
+    "loan_type",
+    "loan_purpose",
+    "lien_status",
+    "construction_method",
+    "total_units",
+    "conforming_loan_limit",
+    "open_end_line_of_credit",
+    "negative_amortization",
+    "interest_only_payment",
+    "balloon_payment",
+    "submission_of_application"
+  ],
+  "thresholds": {
+    "enhanced": 0.1584,
+    "senior": 0.742
+  },
+  "categories": {
+    "loan_type": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "loan_purpose": [
+      "1",
+      "2",
+      "31",
+      "32"
+    ],
+    "lien_status": [
+      "1",
+      "2"
+    ],
+    "construction_method": [
+      "1",
+      "2"
+    ],
+    "total_units": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5-24"
+    ],
+    "conforming_loan_limit": [
+      "C",
+      "NC",
+      "missing"
+    ],
+    "open_end_line_of_credit": [
+      "missing"
+    ],
+    "negative_amortization": [
+      "1",
+      "2"
+    ],
+    "interest_only_payment": [
+      "1",
+      "2"
+    ],
+    "balloon_payment": [
+      "1",
+      "2"
+    ],
+    "submission_of_application": [
+      "1",
+      "2"
+    ]
+  },
+  "best_iteration": 382
+}
